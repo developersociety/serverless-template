@@ -4,19 +4,19 @@ name = "{{ cookiecutter.project_slug }}"
 requires-python = "==3.14.*"
 dependencies = [
     "flask<4.0",
-    "sentry-sdk<3.0",
+    "sentry-sdk<4.0",
     "serverless-wsgi<4.0",
 ]
 
 [dependency-groups]
 production = [
-    "awslambdaric<4.0",
+    "awslambdaric<5.0",
 ]
 testing = [
     "coverage<8.0",
     "pytest<10.0",
     "pytest-flask<2.0",
-    "ruff<0.16",
+    "ruff<0.18",
     "tox-uv-bare<2.0",
 ]
 dev = [
